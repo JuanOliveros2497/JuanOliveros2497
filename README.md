@@ -78,10 +78,9 @@
 
 ###
 
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JuanOliveros2497/JuanOliveros2497/pacman-output/bomberman-contribution-graph-dark.svg?game=bomberman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JuanOliveros2497/JuanOliveros2497/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/JuanOliveros2497/JuanOliveros2497/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JuanOliveros2497/JuanOliveros2497/output/bomberman-contribution-graph-dark.svg">
+  <img alt="Bomberman contribution graph" src="https://raw.githubusercontent.com/JuanOliveros2497/JuanOliveros2497/output/bomberman-contribution-graph.svg">
 </picture>
 
 ###
