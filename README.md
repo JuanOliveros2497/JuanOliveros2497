@@ -52,7 +52,7 @@
 
 ###
 
-<h1 data-importer="text" align="left">Language</h1>
+<h1 data-importer="text" align="left">Languages</h1>
 
 ###
 
